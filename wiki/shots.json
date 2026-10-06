@@ -1,0 +1,6 @@
+{"shots": [
+  {"from": "run/booth/screenshots/booth-torch-in-hand.png", "to": "img/torch.webp", "crop": [0, 60, 854, 480]},
+  {"from": "run/booth/screenshots/booth-torch-engine-off.png", "to": "img/torch-off.webp", "crop": [0, 60, 854, 480]},
+  {"from": "run/booth/screenshots/booth-glowstone-dropped.png", "to": "img/glowstone.webp", "crop": [0, 60, 854, 480]},
+  {"from": "run/booth/screenshots/booth-burning-cow.png", "to": "img/burning.webp", "crop": [0, 60, 854, 480]}
+]}
