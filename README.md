@@ -94,4 +94,4 @@ Sub-block interpolated light movement with the original point/line brightness an
 
 ## Licence
 
-AGPL-3.0-or-later. Copyright 2026 Rusty Shackleford and nfx.
+AGPL-3.0-or-later. Copyright 2026 Chunkworks.
